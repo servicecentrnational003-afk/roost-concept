@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roost, drone shows in Nashville</title>
+<meta name="description" content="Type two messages. 600 drones write both in the sky over a lake near Nashville: one reads from the lawn, the other from the water.">
+<meta property="og:title" content="Roost, drone shows in Nashville">
+<meta property="og:description" content="Type two messages. 600 drones write both in the sky over a lake near Nashville: one reads from the lawn, the other from the water. A design concept.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/roost-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/roost-concept/">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b09">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="lake">
+<canvas id="sky" tabindex="-1" aria-hidden="true"></canvas>
+
+<header>
+  <a id="logo" href="./" data-to="lake" aria-label="Roost, first page"></a>
+  <h1>600 drones write in the sky over your night. The lawn reads one thing, the water another.</h1>
+</header>
+<nav class="links" aria-label="Pages">
+  <a href="shows.html" data-to="shows">Shows</a>
+  <a href="night.html" data-to="night">The night</a>
+  <a href="book.html" data-to="book">Book</a>
+</nav>
+
+<main class="desk" aria-label="Write in the sky">
+  <label class="side" data-side="0">
+    <span>From the lawn it says</span>
+    <input id="a" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done">
+  </label>
+
+  <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Where you stand" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" aria-valuetext="On the lawn">
+    <svg viewBox="0 0 132 76" aria-hidden="true">
+      <path class="shore" d="M12 64A54 54 0 0 1 120 64"/>
+      <g id="plan"><path d="M46 64H86"/></g>
+      <circle id="you" r="7" cx="12" cy="64"/>
+    </svg>
+  </div>
+
+  <label class="side" data-side="1">
+    <span>From the water it says</span>
+    <input id="b" placeholder="the same" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done">
+  </label>
+
+  <fieldset class="lights">
+    <legend class="sr">Colour of the lights</legend>
+  </fieldset>
+
+  <div class="end">
+    <p id="count" aria-live="polite"></p>
+    <button id="share" type="button">Copy this sky</button>
+  </div>
+</main>
+<p id="hint" class="stay" aria-hidden="true"></p>
+<noscript>This sky needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

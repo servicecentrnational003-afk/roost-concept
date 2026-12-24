@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The night, Roost</title>
+<meta name="description" content="What happens on the field from four in the afternoon until the drones are home, and what wind does to a show.">
+<meta property="og:title" content="The night, Roost">
+<meta property="og:description" content="What happens on the field from four in the afternoon until the drones are home, and what wind does to a show. A design concept.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/roost-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/roost-concept/night.html">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b09">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="night">
+<canvas id="sky" tabindex="-1" aria-hidden="true"></canvas>
+
+<header>
+  <a id="logo" href="./" data-to="lake" aria-label="Roost, first page"></a>
+  <h1>One evening on one field, July 4. Scroll through the hours.</h1>
+</header>
+<nav class="links" aria-label="Pages">
+  <a href="shows.html" data-to="shows">Shows</a>
+  <a href="night.html" data-to="night">The night</a>
+  <a href="book.html" data-to="book">Book</a>
+</nav>
+
+<main class="desk wide">
+  <p id="clock" aria-hidden="true">4:00 pm</p>
+  <div class="copy">
+    <article class="on">
+      <h2>4:00, the van</h2>
+      <p>Three of us walk the field, mark the landing grid and look for wires. You do not have to be there yet.</p>
+    </article>
+    <article>
+      <h2>5:30, the grid</h2>
+      <p>600 drones, ten abreast and three feet apart. Every one gets a fresh battery and its own place to come back to.</p>
+    </article>
+    <article>
+      <h2>7:45, the wind</h2>
+      <p>The mast reads the wind every second. At eight we call you and say yes or no.</p>
+    </article>
+    <article>
+      <h2>8:56, dark enough</h2>
+      <p>The sun is nine degrees down. The lights run once through the rows, and any drone that stays dark is swapped.</p>
+    </article>
+    <article>
+      <h2>9:15, up</h2>
+      <p>All of them are off the grass in ten seconds. They stay up for eleven minutes and land with a third of the battery left.</p>
+    </article>
+    <article>
+      <h2>And if the wind gets up?</h2>
+      <p class="wind"><label for="wind" class="sr">Wind</label><input id="wind" type="range" min="0" max="34" value="9"><output id="blow" for="wind"></output></p>
+    </article>
+  </div>
+  <a class="go" href="book.html" data-to="book">Find a night</a>
+</main>
+<div class="track stay" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<noscript>This sky needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

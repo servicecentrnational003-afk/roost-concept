@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shows, Roost</title>
+<meta name="description" content="Three drone shows that answer the hand: a guitar over the river, two birds over a wedding, a snowflake you draw yourself.">
+<meta property="og:title" content="Shows, Roost">
+<meta property="og:description" content="Three drone shows that answer the hand: a guitar over the river, two birds over a wedding, a snowflake you draw yourself. A design concept.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/roost-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/roost-concept/shows.html">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b09">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shows">
+<canvas id="sky" tabindex="-1" aria-hidden="true"></canvas>
+
+<header>
+  <a id="logo" href="./" data-to="lake" aria-label="Roost, first page"></a>
+  <h1>Three shows we fly most often. Reach into the sky, each one answers.</h1>
+</header>
+<nav class="links" aria-label="Pages">
+  <a href="shows.html" data-to="shows">Shows</a>
+  <a href="night.html" data-to="night">The night</a>
+  <a href="book.html" data-to="book">Book</a>
+</nav>
+
+<main class="desk wide">
+  <div class="copy">
+    <article class="on">
+      <h2>For a town by the river</h2>
+      <p>A guitar as wide as the bridge, readable from both banks. 450 drones, room for 20,000 people, from $27,100.</p>
+      <p class="do">Press and drag across the strings to play it.</p>
+    </article>
+    <article>
+      <h2>For two people</h2>
+      <p>A pair of martins circles over the meadow while dinner goes on. 344 drones, quieter than the table, from $22,300.</p>
+      <p class="do">Move over the sky and they follow.</p>
+    </article>
+    <article>
+      <h2>For the first snow</h2>
+      <p>The town draws its own flake and we fly it the same evening, down to 14 °F. 200 to 600 drones, from $15,800.</p>
+      <p class="do">Draw one arm and the drones repeat it all round. <span id="flake" aria-live="polite"></span> <button id="again" class="plain" type="button" hidden>Start over</button></p>
+    </article>
+  </div>
+  <nav class="tabs" aria-label="Three shows">
+    <a href="#town" aria-current="true">River</a>
+    <a href="#two">Wedding</a>
+    <a href="#winter">Winter</a>
+  </nav>
+</main>
+<div class="track stay" aria-hidden="true"><i id="town"></i><i id="two"></i><i id="winter"></i></div>
+<div class="hand stay" aria-hidden="true"></div>
+<noscript>This sky needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a night, Roost</title>
+<meta name="description" content="The coming year as a line of lights. Pick a night and see when it gets dark over Nashville, where the moon is and what the show costs.">
+<meta property="og:title" content="Book a night, Roost">
+<meta property="og:description" content="The coming year as a line of lights. Pick a night and see when it gets dark over Nashville, where the moon is and what the show costs. A design concept.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/roost-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/roost-concept/book.html">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b09">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="book">
+<canvas id="sky" tabindex="-1" aria-hidden="true"></canvas>
+
+<header>
+  <a id="logo" href="./" data-to="lake" aria-label="Roost, first page"></a>
+  <h1>Every light is a night of the coming year. The higher it hangs, the later it gets dark.</h1>
+</header>
+<nav class="links" aria-label="Pages">
+  <a href="shows.html" data-to="shows">Shows</a>
+  <a href="night.html" data-to="night">The night</a>
+  <a href="book.html" data-to="book">Book</a>
+</nav>
+
+<main class="desk wide book">
+  <div class="pick">
+    <h2 id="date" aria-live="polite"></h2>
+    <p id="sky-notes"></p>
+    <div class="row"><button class="plain" type="button" data-by="-1">Earlier</button><label for="night" class="sr">Night</label><input id="night" type="range" min="0" max="364"><button class="plain" type="button" data-by="1">Later</button></div>
+  </div>
+  <div class="pay">
+    <p><b id="price"></b> <span id="minutes"></span></p>
+    <div class="row"><label for="many" id="many-is"></label><input id="many" type="range" min="100" max="600" step="20"></div>
+  </div>
+  <button id="open" type="button">Ask for this night</button>
+</main>
+<dialog id="ask" class="stay" aria-labelledby="ask-title">
+  <form>
+    <h2 id="ask-title">Ask for this night</h2>
+    <p id="ask-date"></p>
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Where<input name="place" placeholder="Town, field or lake"></label>
+    <label>What should the sky say?<input name="words" maxlength="40"></label>
+    <div class="row"><button type="submit">Send the request</button><button class="plain" type="button" data-close>Not yet</button></div>
+  </form>
+  <div id="done" hidden>
+    <h2>Nothing was sent</h2>
+    <p>Roost is a design concept, so there is no crew to call you back. On a real site this is where your request would go out.</p>
+    <button type="button" data-close>Back to the sky</button>
+  </div>
+</dialog>
+<noscript>This sky needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
