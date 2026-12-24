@@ -7,6 +7,8 @@ A concept site for a made-up drone show company in Nashville. One sky and 600 dr
 - **The night:** scroll through one evening from the van at four to the start in the dark, then turn up the wind until the drones land.
 - **Book:** every light is a night of the coming year, hung at the hour when it gets dark. Drag along them; the moon is where it will really be.
 
+Live: https://servicecentrnational003-afk.github.io/roost-concept/ and a one-minute film of it at work: [promo/roost-film.mp4](promo/roost-film.mp4).
+
 Plain HTML, CSS and JavaScript with WebGL2, no build step. Run it with any static server, for example `python -m http.server`.
 
 | File | What it does |
